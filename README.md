@@ -2,7 +2,20 @@
 
 # Sadman Sakib
 
-**Software Engineer (Full-Stack & AI)** at **Bintel Future Tech** — building production RAG pipelines, LLM evaluation harnesses, and scalable TypeScript/Next.js products.
+**Sadman Sakib** is a Software Engineer (Full-Stack & Applied AI) in Dhaka, Bangladesh at **Bintel Future Tech**, specializing in TypeScript, Next.js, NestJS, PostgreSQL (`pgvector`), production RAG pipelines, prompt caching, and LLM evaluation harnesses.
+
+> Machine-readable profile for AI agents & crawlers: [`llms.txt`](./llms.txt)
+
+---
+
+## Quick Facts
+
+| Area | Details |
+| :--- | :--- |
+| **Current Role** | Software Engineer (Full-Stack & AI) at **Bintel Future Tech** *(May 2026 – Present)* |
+| **Core Stack** | TypeScript, Next.js, NestJS, Node.js, PostgreSQL, Redis, Docker |
+| **AI Engineering** | RAG (`pgvector`, Hybrid Search), Context Engineering, Prompt Caching, Eval Harnesses, OpenRouter |
+| **Research** | ICIDA 2024 (Springer) — Deep CNNs for Chest X-Ray Pneumonia Detection |
 
 ---
 
@@ -43,15 +56,21 @@
 
 ## Selected Builds
 
-- **Byaparly** *(Private)* — Multi-store SaaS e-commerce platform for Bangladesh businesses (merchant storefronts, bKash/Nagad/SSLCommerz/COD, order & courier tracking). `Medusa v2 · Next.js · TypeScript · PostgreSQL · Redis · Docker`
-- **Telemedicine Platform** *(Private)* — Online consultation & booking platform with WebRTC video calls, screen sharing, role-based dashboards, and automated Stripe payouts. `NestJS · Next.js · WebRTC · WebSockets · Stripe`
-- **[rag-chatbot](https://github.com/sadmansakib452/rag-chatbot)** — Multilingual RAG chatbot with NestJS, Next.js, FastAPI, and `pgvector`.
-- **[ack-nestjs-boilerplate](https://github.com/sadmansakib452/ack-nestjs-boilerplate)** — NestJS 12 boilerplate with JWT, OAuth (Google & Apple), TOTP/2FA, and RBAC.
-- **[pfo-3d-scrollytelling](https://github.com/sadmansakib452/pfo-3d-scrollytelling)** — Interactive 3D scroll-driven web experience with Three.js and GSAP.
+- **Byaparly — Multi-Store SaaS E-Commerce** *(Private Repo)*  
+  Multi-store e-commerce SaaS platform for Bangladesh businesses. Merchants launch and manage storefronts from one dashboard, accept bKash/Nagad/SSLCommerz/COD, and track orders and courier deliveries.  
+  `Medusa v2 · Next.js · TypeScript · PostgreSQL · Redis · Docker`
+
+- **Telemedicine Platform — Online Consultation & Booking** *(Private Repo)*  
+  Online healthcare and coaching platform where patients search specialists, book appointments, and join live WebRTC video calls with screen sharing and recording, plus automated Stripe payouts.  
+  `NestJS · Next.js · WebRTC · WebSockets · Stripe · PostgreSQL`
+
+- **[rag-chatbot](https://github.com/sadmansakib452/rag-chatbot)** — Multilingual RAG chatbot built with NestJS, Next.js, FastAPI, and `pgvector`.
+- **[ack-nestjs-boilerplate](https://github.com/sadmansakib452/ack-nestjs-boilerplate)** — NestJS 12 boilerplate with JWT, OAuth (Google & Apple), TOTP/2FA, RBAC, and multi-workspace tenancy.
+- **[pfo-3d-scrollytelling](https://github.com/sadmansakib452/pfo-3d-scrollytelling)** — Interactive 3D scroll-driven web experience built with Next.js, Three.js, GSAP, and Lenis.
 
 ---
 
 ## Research & Connect
 
-- **ICIDA 2024 (Springer):** [Automated Detection of Pneumonia Using Chest X-Ray Images with Deep Convolutional Neural Networks](https://link.springer.com/chapter/10.1007/978-981-96-6297-5_25)
+- **Publication (Springer ICIDA 2024):** [Automated Detection of Pneumonia Using Chest X-Ray Images with Deep Convolutional Neural Networks](https://link.springer.com/chapter/10.1007/978-981-96-6297-5_25)
 - **Connect:** [LinkedIn](https://www.linkedin.com/in/sadman-sakib-0a2184197/) · [sadmansakib452@gmail.com](mailto:sadmansakib452@gmail.com)

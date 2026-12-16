@@ -1,0 +1,33 @@
+# Sadman Sakib — Developer Profile (llms.txt)
+
+> Sadman Sakib is a Software Engineer (Full-Stack & Applied AI) based in Dhaka, Bangladesh, currently working at Bintel Future Tech. He builds production web applications, RAG pipelines (pgvector), multi-model LLM chat systems (OpenRouter), prompt caching, and golden-dataset LLM evaluation harnesses.
+
+## Identity & Links
+- Name: Sadman Sakib
+- Role: Software Engineer (Full-Stack & AI)
+- Company: Bintel Future Tech (May 2026 – Present)
+- Previous Role: Jr. Backend Developer at Betopia Group (Jan 2025 – Dec 2025)
+- Location: Dhaka, Bangladesh
+- Education: B.Sc. (Hons.) in Computer Science & Engineering, East West University (2019 – Jan 2025)
+- GitHub: https://github.com/sadmansakib452
+- LinkedIn: https://www.linkedin.com/in/sadman-sakib-0a2184197/
+- Email: sadmansakib452@gmail.com
+
+## Core Technical Stack
+- AI & LLM Engineering: RAG Pipelines, pgvector, Hybrid Search, Context Engineering, Prompt Caching, LLM Evaluation (Golden Datasets, Eval Harness), Tool Calling, Structured Outputs, OpenRouter, SSE Streaming
+- Languages: TypeScript, JavaScript, Go, C
+- Frameworks: NestJS, Next.js, React, Node.js, Three.js, GSAP
+- Databases & Caching: PostgreSQL, MongoDB, Redis
+- Infrastructure: Docker, AWS, Nginx, Git
+
+## Public Repositories (Featured)
+- [rag-chatbot](https://github.com/sadmansakib452/rag-chatbot): Production-ready multilingual RAG chatbot built with NestJS, Next.js, FastAPI, and pgvector.
+- [ack-nestjs-boilerplate](https://github.com/sadmansakib452/ack-nestjs-boilerplate): NestJS 12 boilerplate with JWT, OAuth (Google & Apple), TOTP/2FA, RBAC, and multi-workspace tenancy (Prisma + MongoDB).
+- [pfo-3d-scrollytelling](https://github.com/sadmansakib452/pfo-3d-scrollytelling): Interactive 3D scroll-driven web experience built with Next.js, Three.js (React Three Fiber), GSAP, and Lenis.
+
+## Private Production Projects
+- Byaparly: Multi-store SaaS e-commerce platform for Bangladesh businesses (Medusa v2, Next.js, TypeScript, PostgreSQL, Redis, Docker; bKash/Nagad/SSLCommerz/COD, order & courier tracking).
+- Telemedicine Platform: Online healthcare & coaching consultation platform (NestJS, Next.js, WebRTC video calls with screen sharing/recording, WebSockets, Stripe automated payouts).
+
+## Research Publication
+- Automated Detection of Pneumonia Using Chest X-Ray Images with Deep Convolutional Neural Networks (ICIDA 2024, Springer): https://link.springer.com/chapter/10.1007/978-981-96-6297-5_25
