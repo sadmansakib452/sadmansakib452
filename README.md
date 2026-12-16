@@ -1,96 +1,64 @@
-# Hi, I'm Sadman Sakib
+![Sadman Sakib — Software Engineer (Full-Stack & AI)](./assets/banner.png)
 
-**Software Developer** | Full-Stack Enthusiast | AI & Web Dev Explorer  
-📍 Dhaka, Bangladesh | 📧 sadmansakib452@gmail.com | ☎ +8801846-888679  
+# Sadman Sakib
 
----
+**Software Engineer (Full-Stack & AI)** based in Dhaka, Bangladesh.
 
-## About Me
-Hello! I'm Sadman Sakib, a recent Computer Science & Engineering graduate from East West University (EWU), Bangladesh. With a passion for building scalable, user-centric applications, I specialize in full-stack development using modern technologies like TypeScript, Next.js, and Nest.js. Currently working as a Software Developer at Backbencher Studio (BETOPIA GROUP), I focus on creating efficient APIs, optimizing databases, and integrating frontend-backend systems. My journey started with simple HTML projects and evolved into complex real-time platforms, blending web dev with AI/ML interests. I'm always eager to collaborate on innovative projects—let's connect!
+I build production web applications and applied AI systems—combining full-stack TypeScript/Node.js engineering with RAG pipelines, context engineering, prompt caching, and LLM evaluation harnesses.
 
 ---
 
-## Skills
-Here's a snapshot of my technical toolkit:
+## Current Focus
 
-| Category       | Technologies/Tools                          |
-|----------------|---------------------------------------------|
-| **Languages**  | JavaScript, TypeScript, Go, C               |
-| **Frameworks** | Nest.js, React, Next.js                     |
-| **Technologies**| AWS, Git, Docker, WebRTC, WebSockets, Stripe |
-| **Other**      | Database Optimization, API Design, Transfer Learning (CNNs) |
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=FF9900)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
----
-
-## Professional Experience
-### Software Developer @ BETOPIA GROUP – Backbencher Studio  
-*January 2025 – Present*  
-- Designed and developed scalable APIs using Nest.js for robust backend functionality.  
-- Optimized database performance through efficient design and query improvements.  
-- Contributed to full-stack development by integrating frontend (Next.js) with backend services using TypeScript and Go.  
-
-(Also contributed to private full-stack projects involving KPI dashboards, CRM integrations, dynamic booking systems with Prisma, and e-commerce APIs with GraphQL/REST.)
+- **Role:** Software Engineer at **Bintel Future Tech** *(May 2026 – Present)*
+- **AI Engineering:** RAG chatbots (`pgvector`, hybrid search), multi-model LLM chat via OpenRouter (SSE streaming, tool calling, structured outputs), prompt caching, and golden-dataset evaluation harnesses.
+- **Full-Stack & Interactive Web:** Web apps, management dashboards, e-commerce workflows, and scroll-driven 3D interfaces using Next.js, NestJS, TypeScript, Three.js, and GSAP.
+- **Previous Experience:** Jr. Backend Developer at **Betopia Group** *(Jan 2025 – Dec 2025)* — built 10+ NestJS REST APIs, reduced PostgreSQL query latency by ~40%, and shipped real-time WebSocket features.
 
 ---
 
 ## Featured Projects
-### Telemedicine Platform  
-A full-stack platform enabling patients to search for coaches, book appointments, and conduct secure video calls. (Currently private/upcoming; link will be public soon.)  
-- **Highlights**: Secure WebRTC video calls with screen sharing/recording; multi-role access (patients, coaches, admins); real-time notifications via WebSockets; Stripe for payouts.  
-- **Challenges Solved**: Configured SDP/ICE for reliable calls; used WebSockets for instant sync; designed responsive UI for cross-device compatibility.  
-- **Tech Stack**: Next.js, Nest.js, WebRTC, WebSockets, Stripe.  
-[GitHub Repo (Upcoming)](https://github.com/sadmansakib452/telemedicine_platform)  
 
-### EWU Event Management System  
-A JavaScript-based app for managing university events, likely developed during my time at EWU.  
-- **Features**: Event scheduling, registration, and basic admin tools.  
-- **Tech Stack**: JavaScript.  
-[View Repo](https://github.com/sadmansakib452/ewu-event-management)  
+### Private Production Projects
+- **Byaparly — Multi-Store SaaS E-Commerce Platform** *(Private Repo)*  
+  Multi-store e-commerce SaaS platform built for Bangladesh businesses. Merchants can launch and manage their own storefronts from a single admin dashboard, accept local payments (bKash, Nagad, SSLCommerz, Cash on Delivery), and track orders and courier deliveries end-to-end.  
+  `Stack: Medusa v2 · Next.js · TypeScript · PostgreSQL · Redis · Docker`
 
-### Ema John Simple (E-Commerce App)  
-A simple e-commerce prototype inspired by tutorials, demonstrating cart management and product display.  
-- **Features**: Product listing, shopping cart, basic checkout flow.  
-- **Tech Stack**: JavaScript, React.  
-[View Repo](https://github.com/sadmansakib452/ema-john-simple)  
+- **Telemedicine Platform — Online Consultation & Booking** *(Private Repo)*  
+  Online healthcare and coaching platform where patients can search for specialists, book appointments, and join live WebRTC video consultations with screen sharing and call recording. Includes role-based dashboards, real-time notifications, and automated Stripe payouts.  
+  `Stack: NestJS · Next.js · WebRTC · WebSockets · Stripe · PostgreSQL`
 
-### Other Projects  
-- **My First Website**: Beginner HTML static site. [View Repo](https://github.com/sadmansakib452/my-first-website)  
-- **Learning Management System**: HTML-based LMS prototype. [View Repo](https://github.com/sadmansakib452/learning-management-system)  
-- **React App**: Basic React boilerplate project. [View Repo](https://github.com/sadmansakib452/react-app)  
+### Public Repositories
+- **[rag-chatbot](https://github.com/sadmansakib452/rag-chatbot)** — Multilingual RAG chatbot built with NestJS, Next.js, FastAPI, and `pgvector`.
+- **[ack-nestjs-boilerplate](https://github.com/sadmansakib452/ack-nestjs-boilerplate)** — NestJS 12 backend boilerplate with JWT, OAuth (Google & Apple), TOTP/2FA, and RBAC.
+- **[pfo-3d-scrollytelling](https://github.com/sadmansakib452/pfo-3d-scrollytelling)** — Interactive 3D scroll-driven web experience.
 
 ---
 
-## Achievements
-- Co-authored a research paper on "Automated Detection of Pneumonia Using Chest X-Ray Images with Deep Convolutional Neural Networks" presented at the 3rd International Conference on Innovation in Data Analytics (ICIDA 2024). The study utilized CNN models like ResNet50V2 (achieving 99% training accuracy and 92.71% validation accuracy) and InceptionV3 on a dataset of 5,863 chest X-ray images, with preprocessing via CLAHE for enhanced feature extraction.  
-  [Read Paper on ResearchGate](https://www.researchgate.net/publication/395089213_Automated_Detection_of_Pneumonia_Using_Chest_X-Ray_Images_with_Deep_Convolutional_Neural_Networks)  
+## Tech Stack
+
+- **AI & LLM Engineering:** RAG Pipelines, `pgvector`, Hybrid Search, Context Engineering, Prompt Caching, LLM Evaluation (Golden Datasets, Eval Harness), Tool Calling, Structured Outputs, OpenRouter, SSE Streaming
+- **Languages:** TypeScript, JavaScript, Go, C
+- **Frameworks & Libraries:** NestJS, Next.js, React, Node.js, Three.js, GSAP
+- **Databases & Caching:** PostgreSQL, MongoDB, Redis
+- **Infrastructure & Tools:** Docker, AWS, Nginx, Git
 
 ---
 
-## GitHub Stats
-![Sadman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sadmansakib452&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sadmansakib452&layout=compact&theme=radical)  
-![Streak Stats](https://github-readme-streak-stats.herokuapp.com?user=sadmansakib452&theme=radical)  
+## Research
 
-(Stats are dynamic—commit regularly to keep them updated!)
+- **Automated Detection of Pneumonia Using Chest X-Ray Images with Deep Convolutional Neural Networks**  
+  Presented at *ICIDA 2024* — [Read on SpringerLink](https://link.springer.com/chapter/10.1007/978-981-96-6297-5_25)
 
 ---
 
-## Connect with Me
-- [LinkedIn](https://www.linkedin.com/in/sadman-sakib-0a2184197)  
-- [Email](mailto:sadmansakib452@gmail.com)  
-- [GitHub](https://github.com/sadmansakib452)  
+## Education
 
-Feel free to reach out for collaborations, questions, or just to chat about tech! 🚀  
+- **B.Sc. (Hons.) in Computer Science & Engineering** — East West University, Bangladesh *(2019 – Jan 2025)*
 
 ---
 
-*Last Updated: October 2025*  
-© Sadman Sakib. All rights reserved.
+## Connect
+
+- **LinkedIn:** [linkedin.com/in/sadman-sakib-0a2184197](https://www.linkedin.com/in/sadman-sakib-0a2184197/)
+- **Email:** [sadmansakib452@gmail.com](mailto:sadmansakib452@gmail.com)
